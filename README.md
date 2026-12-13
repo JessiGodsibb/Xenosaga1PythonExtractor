@@ -43,8 +43,8 @@ retouched.
 > people who love the game.
 
 This kit has two siblings, built the same way:
-[Episode II](https://github.com/LinuxJessi/Xenosaga2PythonExtractor) and
-[Episode III](https://github.com/LinuxJessi/Xenosaga3PythonExtractor).
+[Episode II](https://github.com/JessiGodsibb/Xenosaga2PythonExtractor) and
+[Episode III](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor).
 New here? **[docs/BROWSING.md](docs/BROWSING.md)** shows what comes out and
 which folders to open first.
 
@@ -473,5 +473,5 @@ the whole writing layer were worked out for this kit.
 Xenosaga Episode I was made by Monolith Soft and published by Namco. This
 project is not affiliated with either and contains no game data.
 
-**Sibling kits:** [Episode II](https://github.com/LinuxJessi/Xenosaga2PythonExtractor) ·
-[Episode III](https://github.com/LinuxJessi/Xenosaga3PythonExtractor)
+**Sibling kits:** [Episode II](https://github.com/JessiGodsibb/Xenosaga2PythonExtractor) ·
+[Episode III](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor)

@@ -217,7 +217,7 @@ if sys.platform == "darwin":
         coll,
         name="Xenosaga-I-Extractor.app",
         icon=str(ICNS) if ICNS.exists() else None,
-        bundle_identifier="io.github.linuxjessi.xenosaga1extractor",
+        bundle_identifier="io.github.jessigodsibb.xenosaga1extractor",
         info_plist={
             "CFBundleName": "Xenosaga I Extractor",
             "CFBundleDisplayName": "Xenosaga I Extractor",

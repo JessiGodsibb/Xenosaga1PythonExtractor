@@ -60,7 +60,7 @@ def _make_translation_app() -> bool:
 <plist version="1.0"><dict>
   <key>CFBundleName</key><string>Xenosaga I Translation Editor</string>
   <key>CFBundleDisplayName</key><string>Xenosaga I Translation Editor</string>
-  <key>CFBundleIdentifier</key><string>io.github.linuxjessi.xenosaga1extractor.translate</string>
+  <key>CFBundleIdentifier</key><string>io.github.jessigodsibb.xenosaga1extractor.translate</string>
   <key>CFBundleExecutable</key><string>{TR_NAME}</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleIconFile</key><string>icon.icns</string>
